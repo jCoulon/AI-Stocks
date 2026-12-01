@@ -1,20 +1,20 @@
 {
  "ticker": "ARM",
- "fetched": "2026-11-28",
+ "fetched": "2026-12-01",
  "source": "Nasdaq",
  "spot": 205.97,
  "straddles": [
   {
    "expiry": "2026-12-04",
    "strike": 187.5,
-   "straddle": 22.6,
-   "move": 0.10972471719182406
+   "straddle": 20.045,
+   "move": 0.09731999805796962
   },
   {
    "expiry": "2026-12-11",
    "strike": 187.5,
-   "straddle": 28.325000000000003,
-   "move": 0.13752002718842551
+   "straddle": 25.475,
+   "move": 0.12368306063989902
   }
  ]
 }

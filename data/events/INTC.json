@@ -1,8 +1,12 @@
 {
  "ticker": "INTC",
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "source": "Nasdaq",
- "next_earnings": null,
+ "next_earnings": {
+  "date": "2027-01-28",
+  "estimated": true,
+  "timing": ""
+ },
  "past_earnings": [
   "2025-10-23",
   "2026-01-22",

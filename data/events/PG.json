@@ -1,8 +1,12 @@
 {
  "ticker": "PG",
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "source": "Nasdaq",
- "next_earnings": null,
+ "next_earnings": {
+  "date": "2027-01-28",
+  "estimated": true,
+  "timing": ""
+ },
  "past_earnings": [
   "2025-10-24",
   "2026-01-22",

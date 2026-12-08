@@ -1,8 +1,12 @@
 {
  "ticker": "CVX",
- "fetched": "2026-12-05",
+ "fetched": "2026-12-08",
  "source": "Nasdaq",
- "next_earnings": null,
+ "next_earnings": {
+  "date": "2027-01-29",
+  "estimated": true,
+  "timing": ""
+ },
  "past_earnings": [
   "2025-10-31",
   "2026-01-30",

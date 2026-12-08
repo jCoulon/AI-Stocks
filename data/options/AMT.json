@@ -1,20 +1,26 @@
 {
  "ticker": "AMT",
- "fetched": "2026-12-05",
+ "fetched": "2026-12-08",
  "source": "Nasdaq",
  "spot": 187.78,
  "straddles": [
   {
    "expiry": "2026-12-18",
    "strike": 190.0,
-   "straddle": 9.15,
-   "move": 0.04872723399723081
+   "straddle": 7.75,
+   "move": 0.04127170092661625
   },
   {
    "expiry": "2027-01-15",
    "strike": 190.0,
-   "straddle": 13.55,
-   "move": 0.0721589093620194
+   "straddle": 12.85,
+   "move": 0.0684311428267121
+  },
+  {
+   "expiry": "2027-02-19",
+   "strike": 190.0,
+   "straddle": 18.3,
+   "move": 0.09745446799446161
   }
  ]
 }

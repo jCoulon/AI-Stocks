@@ -1,10 +1,10 @@
 {
  "ticker": "CVX",
- "fetched": "2026-12-05",
+ "fetched": "2026-12-08",
  "source": "Nasdaq",
  "market_cap": 417023173335.0,
  "price": null,
- "target_mean": 243.38,
+ "target_mean": 244.75,
  "target_high": 266.0,
  "target_low": 218.0,
  "analysts": 18.0,

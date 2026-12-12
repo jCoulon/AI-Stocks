@@ -1,8 +1,8 @@
 {
  "ticker": "NBIS",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "source": "Nasdaq",
- "market_cap": 27005601741.0,
+ "market_cap": 24685814693.0,
  "price": null,
  "target_mean": 253.18,
  "target_high": 399.0,

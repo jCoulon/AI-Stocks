@@ -1,10 +1,10 @@
 {
  "ticker": "XOM",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "source": "Nasdaq",
- "market_cap": 640437923708.0,
+ "market_cap": 622203799383.0,
  "price": null,
- "target_mean": 188.0,
+ "target_mean": 187.72,
  "target_high": 217.0,
  "target_low": 162.0,
  "analysts": 21.0,

@@ -1,12 +1,8 @@
 {
  "ticker": "LLY",
- "fetched": "2026-12-12",
+ "fetched": "2026-12-15",
  "source": "Nasdaq",
- "next_earnings": {
-  "date": "2027-02-03",
-  "estimated": true,
-  "timing": ""
- },
+ "next_earnings": null,
  "past_earnings": [
   "2025-10-30",
   "2026-02-04",

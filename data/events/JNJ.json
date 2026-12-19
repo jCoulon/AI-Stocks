@@ -1,11 +1,11 @@
 {
  "ticker": "JNJ",
- "fetched": "2026-12-18",
+ "fetched": "2026-12-19",
  "source": "Nasdaq",
  "next_earnings": {
-  "date": "2027-01-20",
+  "date": "2027-01-26",
   "estimated": true,
-  "timing": ""
+  "timing": "avant ouverture"
  },
  "past_earnings": [
   "2025-10-14",

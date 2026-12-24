@@ -1,8 +1,8 @@
 {
  "ticker": "TSM",
- "fetched": "2026-12-23",
+ "fetched": "2026-12-24",
  "source": "Nasdaq",
- "market_cap": null,
+ "market_cap": 1814498740664.0,
  "price": null,
  "target_mean": 550.0,
  "target_high": 670.0,

@@ -1,8 +1,8 @@
 {
  "ticker": "SHMD",
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "source": "Nasdaq",
- "market_cap": 159526392.0,
+ "market_cap": 145709145.0,
  "price": null,
  "target_mean": 5.0,
  "target_high": 5.0,

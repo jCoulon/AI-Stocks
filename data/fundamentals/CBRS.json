@@ -1,8 +1,8 @@
 {
  "ticker": "CBRS",
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "source": "Nasdaq",
- "market_cap": 28907680181.0,
+ "market_cap": 27746124102.0,
  "price": null,
  "target_mean": 199.33,
  "target_high": 280.0,

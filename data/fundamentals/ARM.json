@@ -1,8 +1,8 @@
 {
  "ticker": "ARM",
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "source": "Nasdaq",
- "market_cap": 186635291201.0,
+ "market_cap": 182549319033.0,
  "price": null,
  "target_mean": 271.13,
  "target_high": 330.0,

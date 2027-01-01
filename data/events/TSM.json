@@ -1,11 +1,11 @@
 {
  "ticker": "TSM",
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "source": "Nasdaq",
  "next_earnings": {
-  "date": "2027-01-21",
+  "date": "2027-01-14",
   "estimated": true,
-  "timing": ""
+  "timing": "avant ouverture"
  },
  "past_earnings": [
   "2025-10-16",

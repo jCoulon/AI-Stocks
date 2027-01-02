@@ -1,10 +1,10 @@
 {
  "ticker": "WULF",
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "source": "Nasdaq",
  "market_cap": 4784516112.0,
  "price": null,
- "target_mean": 22.58,
+ "target_mean": 22.32,
  "target_high": 47.0,
  "target_low": 12.0,
  "analysts": 20.0,

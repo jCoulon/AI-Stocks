@@ -1,8 +1,12 @@
 {
  "ticker": "CRWV",
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "source": "Nasdaq",
- "next_earnings": null,
+ "next_earnings": {
+  "date": "2027-02-25",
+  "estimated": true,
+  "timing": ""
+ },
  "past_earnings": [
   "2025-11-10",
   "2026-02-26",
